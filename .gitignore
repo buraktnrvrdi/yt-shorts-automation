@@ -1,0 +1,16 @@
+# sırlar
+.env
+.env.*
+!.env.example
+client_secret*.json
+token*.json
+*.pem
+
+# üretilen içerik / çalışma dosyaları
+output/
+history.json
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
